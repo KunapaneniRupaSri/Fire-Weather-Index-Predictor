@@ -1,4 +1,4 @@
-# 🌲🔥 FIRE WEATHER INDEX (FWI) PREDICTOR
+# 🔥 FIRE WEATHER INDEX (FWI) PREDICTOR
 
 The **Fire Weather Index (FWI) Predictor** is a Machine Learning + Flask-based web application that predicts the Fire Weather Index (FWI), a crucial metric used to assess wildfire risk based on environmental conditions.
 
@@ -13,6 +13,12 @@ The **Fire Weather Index (FWI)** measures fire danger using meteorological facto
 This project uses a **Ridge Regression model** to predict FWI values, helping estimate fire risks under varying weather conditions.
 
 ---
+## Features
+
+- Predicts Fire Weather Index (FWI) using weather parameters.
+- Performs data preprocessing and feature scaling before prediction.
+- Uses a Ridge Regression model optimized through hyperparameter tuning.
+- Provides real-time predictions through a Flask-based web application.
 
 # 🤖 MACHINE LEARNING DETAILS
 
@@ -70,7 +76,7 @@ FWI Project/
 │   ├── index.html             # User input page
 │   └── home.html              # Output page
 │
-├── fwi_Rupa.ipynb             # Machine learning notebook
+├── fwi_prediction.ipynb             # Machine learning notebook
 ├── FWI Dataset.xlsx           # Original dataset
 ├── cleaned_fwi_dataset.csv    # Cleaned dataset
 ├── requirements.txt           # Dependencies
@@ -93,10 +99,11 @@ Place these into a folder named **FWI Project**:
 
 Open the folder in VS Code.
 
-### Git Cloning Method
-```
-git clone --branch Kunapaneni_RupaSri https://github.com/Aspire-Infolabs/FWI_PREDICTION.git
-cd FWI_PREDICTION
+## Clone the Repository
+
+```bash
+git clone https://github.com/KunapaneniRupaSri/Fire-Weather-Index-Predictor.git
+cd Fire-Weather-Index-Predictor
 ```
 
 ---
